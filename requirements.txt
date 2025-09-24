@@ -1,0 +1,8 @@
+ollama
+rich
+pandas
+python-dateutil
+pyperclip      # optional: clipboard copy
+tabulate       # optional: pretty tables
+streamlit
+psutil
