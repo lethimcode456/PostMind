@@ -51,7 +51,7 @@ If you prefer a manual setup or are running on a non-Windows operating system, f
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://https://github.com/lethimcode456/PostMind
+    git clone https://github.com/lethimcode456/PostMind
     cd PostMind
     ```
 2.  **Create and activate a Python virtual environment:**
